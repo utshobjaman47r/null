@@ -308,7 +308,8 @@ const stive = {
 }
 
 const checkIn = function(flightNum,passenger){
-  passenger.name = "MR " + passenger.name.trim();
+  flightNum = "thebat"; 
+  passenger.name = "MR " + passenger.name;
 
   if(passenger.passport ===  12457963520 ){
     alert(`Check-in complete for flight ${flightNum}`);
